@@ -1,0 +1,184 @@
+{
+ "authors": {},
+ "cursors": {},
+ "hb": "2026-12-18T18:46:56+00:00",
+ "health": {
+  "exa": {
+   "alerted": false,
+   "fails": 0
+  },
+  "hn": {
+   "alerted": false,
+   "fails": 0
+  },
+  "mastodon": {
+   "alerted": false,
+   "fails": 0
+  },
+  "reddit": {
+   "alerted": true,
+   "fails": 6
+  },
+  "rss": {
+   "alerted": false,
+   "fails": 0
+  }
+ },
+ "seen": {
+  "4RxPH_LhSQ": {
+   "s": "web",
+   "st": "suppressed:bulk-poster",
+   "t": "2026-12-11T17:10:09+00:00"
+  },
+  "5HnLEzhtDQ": {
+   "s": "web",
+   "st": "alerted",
+   "t": "2026-12-11T17:10:09+00:00"
+  },
+  "5xOO_vw_oA": {
+   "s": "web",
+   "st": "alerted",
+   "t": "2026-12-11T17:10:09+00:00"
+  },
+  "AB6wf7JpNg": {
+   "s": "web",
+   "st": "alerted",
+   "t": "2026-12-13T10:00:21+00:00"
+  },
+  "DKKs2BS-uA": {
+   "s": "web",
+   "st": "suppressed:bulk-poster",
+   "t": "2026-12-14T04:47:37+00:00"
+  },
+  "JA7cr1hPCA": {
+   "s": "web",
+   "st": "suppressed:bulk-poster",
+   "t": "2026-12-11T17:10:09+00:00"
+  },
+  "JAE_IsbiBg": {
+   "s": "web",
+   "st": "alerted",
+   "t": "2026-12-18T01:41:48+00:00"
+  },
+  "JG2_GO9ddg": {
+   "s": "web",
+   "st": "alerted",
+   "t": "2026-12-14T04:47:37+00:00"
+  },
+  "JkgpDl1XDA": {
+   "s": "web",
+   "st": "alerted",
+   "t": "2026-12-22T04:00:00+00:00"
+  },
+  "MXFC0RhC9Q": {
+   "s": "web",
+   "st": "alerted",
+   "t": "2026-12-21T16:49:10+00:00"
+  },
+  "NInGXaFIIg": {
+   "s": "web",
+   "st": "alerted",
+   "t": "2026-12-13T10:00:21+00:00"
+  },
+  "NS6KRleuZQ": {
+   "s": "web",
+   "st": "alerted",
+   "t": "2026-12-15T15:47:51+00:00"
+  },
+  "OaX9amoQaw": {
+   "s": "web",
+   "st": "suppressed:bulk-poster",
+   "t": "2026-12-14T04:47:37+00:00"
+  },
+  "OjzOSZXcAA": {
+   "s": "web",
+   "st": "suppressed:bulk-poster",
+   "t": "2026-12-11T17:10:09+00:00"
+  },
+  "Pj0mlydxrA": {
+   "s": "web",
+   "st": "alerted",
+   "t": "2026-12-18T18:46:56+00:00"
+  },
+  "RWa2bgZqVg": {
+   "s": "web",
+   "st": "alerted",
+   "t": "2026-12-18T18:46:56+00:00"
+  },
+  "TScA_nUO-Q": {
+   "s": "web",
+   "st": "suppressed:bulk-poster",
+   "t": "2026-12-11T17:10:09+00:00"
+  },
+  "ZJY7VaZqWQ": {
+   "s": "web",
+   "st": "suppressed:bulk-poster",
+   "t": "2026-12-23T22:05:35+00:00"
+  },
+  "ZUEaMuV2AA": {
+   "s": "web",
+   "st": "alerted",
+   "t": "2026-12-13T10:00:21+00:00"
+  },
+  "cIR58yYgug": {
+   "s": "web",
+   "st": "suppressed:bulk-poster",
+   "t": "2026-12-23T22:05:35+00:00"
+  },
+  "cQLP5SqDEw": {
+   "s": "web",
+   "st": "suppressed:bulk-poster",
+   "t": "2026-12-23T22:05:35+00:00"
+  },
+  "cwjhkijLRg": {
+   "s": "web",
+   "st": "suppressed:bulk-poster",
+   "t": "2026-12-23T22:05:35+00:00"
+  },
+  "ddwroAPUiQ": {
+   "s": "web",
+   "st": "alerted",
+   "t": "2026-12-20T18:40:11+00:00"
+  },
+  "duB0iwogrQ": {
+   "s": "web",
+   "st": "suppressed:bulk-poster",
+   "t": "2026-12-23T22:05:35+00:00"
+  },
+  "eXVqhbhTSA": {
+   "s": "web",
+   "st": "alerted",
+   "t": "2026-12-13T10:00:21+00:00"
+  },
+  "gye41wHQQ": {
+   "s": "web",
+   "st": "alerted",
+   "t": "2026-12-11T17:10:09+00:00"
+  },
+  "s0OO-YORWQ": {
+   "s": "web",
+   "st": "suppressed:bulk-poster",
+   "t": "2026-12-23T22:05:35+00:00"
+  },
+  "wOVdLLMTeQ": {
+   "s": "web",
+   "st": "suppressed:bulk-poster",
+   "t": "2026-12-14T04:47:37+00:00"
+  },
+  "wdXqpLRD4A": {
+   "s": "web",
+   "st": "suppressed:bulk-poster",
+   "t": "2026-12-11T17:10:09+00:00"
+  },
+  "yIXxvQd4dQ": {
+   "s": "web",
+   "st": "alerted",
+   "t": "2026-12-18T22:30:37+00:00"
+  },
+  "zJDFXO01dg": {
+   "s": "web",
+   "st": "alerted",
+   "t": "2026-12-22T04:00:00+00:00"
+  }
+ }
+}
