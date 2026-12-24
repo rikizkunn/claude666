@@ -1,8 +1,25 @@
 {
- "authors": {},
+ "authors": {
+  "bluesky:aunysillyme.bsky.social": [
+   [
+    "QhuYrtgyCg",
+    "2026-12-24T05:18:42+00:00"
+   ]
+  ],
+  "bluesky:liveab.bsky.social": [
+   [
+    "lRbcCM013Q",
+    "2026-12-24T05:18:42+00:00"
+   ]
+  ]
+ },
  "cursors": {},
  "hb": "2026-12-18T18:46:56+00:00",
  "health": {
+  "bluesky": {
+   "alerted": false,
+   "fails": 0
+  },
   "exa": {
    "alerted": false,
    "fails": 0
@@ -100,6 +117,11 @@
    "st": "alerted",
    "t": "2026-12-18T18:46:56+00:00"
   },
+  "QhuYrtgyCg": {
+   "s": "bluesky",
+   "st": "alerted",
+   "t": "2026-12-24T05:18:42+00:00"
+  },
   "RWa2bgZqVg": {
    "s": "web",
    "st": "alerted",
@@ -154,6 +176,11 @@
    "s": "web",
    "st": "alerted",
    "t": "2026-12-11T17:10:09+00:00"
+  },
+  "lRbcCM013Q": {
+   "s": "bluesky",
+   "st": "alerted",
+   "t": "2026-12-24T05:18:42+00:00"
   },
   "s0OO-YORWQ": {
    "s": "web",
