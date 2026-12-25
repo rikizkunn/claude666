@@ -1,15 +1,9 @@
 {
  "authors": {
-  "bluesky:aunysillyme.bsky.social": [
+  "bluesky:techfusiongear.com": [
    [
-    "QhuYrtgyCg",
-    "2026-12-24T05:18:42+00:00"
-   ]
-  ],
-  "bluesky:liveab.bsky.social": [
-   [
-    "lRbcCM013Q",
-    "2026-12-24T05:18:42+00:00"
+    "qf0s0K12Ow",
+    "2026-12-25T10:59:41+00:00"
    ]
   ]
  },
@@ -181,6 +175,11 @@
    "s": "bluesky",
    "st": "alerted",
    "t": "2026-12-24T05:18:42+00:00"
+  },
+  "qf0s0K12Ow": {
+   "s": "bluesky",
+   "st": "alerted",
+   "t": "2026-12-25T10:59:41+00:00"
   },
   "s0OO-YORWQ": {
    "s": "web",
