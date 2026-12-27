@@ -42,11 +42,6 @@
   }
  },
  "seen": {
-  "AB6wf7JpNg": {
-   "s": "web",
-   "st": "alerted",
-   "t": "2026-12-13T10:00:21+00:00"
-  },
   "DKKs2BS-uA": {
    "s": "web",
    "st": "suppressed:bulk-poster",
@@ -76,11 +71,6 @@
    "s": "web",
    "st": "alerted",
    "t": "2026-12-21T16:49:10+00:00"
-  },
-  "NInGXaFIIg": {
-   "s": "web",
-   "st": "alerted",
-   "t": "2026-12-13T10:00:21+00:00"
   },
   "NS6KRleuZQ": {
    "s": "web",
@@ -122,11 +112,6 @@
    "st": "suppressed:bulk-poster",
    "t": "2026-12-23T22:05:35+00:00"
   },
-  "ZUEaMuV2AA": {
-   "s": "web",
-   "st": "alerted",
-   "t": "2026-12-13T10:00:21+00:00"
-  },
   "aWrzjdyVmg": {
    "s": "bluesky",
    "st": "alerted",
@@ -156,11 +141,6 @@
    "s": "web",
    "st": "suppressed:bulk-poster",
    "t": "2026-12-23T22:05:35+00:00"
-  },
-  "eXVqhbhTSA": {
-   "s": "web",
-   "st": "alerted",
-   "t": "2026-12-13T10:00:21+00:00"
   },
   "h1MpujA-4g": {
    "s": "mastodon",
