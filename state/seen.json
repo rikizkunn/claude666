@@ -1,5 +1,12 @@
 {
- "authors": {},
+ "authors": {
+  "bluesky:rheyan.bsky.social": [
+   [
+    "5RbgNkVGuQ",
+    "2026-12-28T18:53:41+00:00"
+   ]
+  ]
+ },
  "cursors": {},
  "hb": "2026-12-25T22:13:13+00:00",
  "health": {
@@ -29,6 +36,11 @@
   }
  },
  "seen": {
+  "5RbgNkVGuQ": {
+   "s": "bluesky",
+   "st": "alerted",
+   "t": "2026-12-28T18:53:41+00:00"
+  },
   "DoOQhMxWyA": {
    "s": "bluesky",
    "st": "alerted",
